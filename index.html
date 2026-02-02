@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Trung tâm Anh ngữ SOFIA</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+
+        nav {
+            background: #2c7be5;
+            padding: 12px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h1, h2 {
+            color: #2c7be5;
+        }
+
+        img {
+            max-width: 100%;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .img-group {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .img-group img {
+            width: 48%;
+        }
+
+        input, textarea, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 8px;
+        }
+
+        button {
+            background: #2c7be5;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1a5fc2;
+        }
+
+        #thongbao {
+            color: green;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .footer-box {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .footer-box div {
+            width: 30%;
+            min-width: 200px;
+        }
+
+        footer h3 {
+            color: #ffcc00;
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #555;
+            margin-top: 15px;
+            padding-top: 10px;
+        }
+    </style>
+
+    <script>
+        function guiGopY() {
+            document.getElementById("thongbao").innerText =
+                "Trung tâm Anh ngữ SOFIA xin cảm ơn ý kiến đóng góp của bạn!";
+        }
+    </script>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav>
+    <a href="#trangchu">Trang chủ</a>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#chuongtrinh">Chương trình học</a>
+    <a href="#hoatdong">Hoạt động</a>
+    <a href="#lienhe">Liên hệ</a>
+</nav>
+
+<!-- TRANG CHỦ -->
+<section id="trangchu">
+    <h1>Trung tâm Anh ngữ SOFIA</h1>
+    <p>
+        Trung tâm Anh ngữ SOFIA là nơi đào tạo tiếng Anh chất lượng,
+        giúp học viên tự tin giao tiếp và phát triển tương lai.
+    </p>
+
+    <div class="img-group">
+        <img src="images/lop_hoc.jpg" alt="Lớp học tại SOFIA">
+        <img src="images/hoc_vien.jpg" alt="Học viên SOFIA">
+    </div>
+</section>
+
+<!-- GIỚI THIỆU -->
+<section id="gioithieu">
+    <h2>Giới thiệu về SOFIA</h2>
+    <p>
+        SOFIA có đội ngũ giáo viên giàu kinh nghiệm, phương pháp giảng dạy
+        hiện đại, môi trường học tập thân thiện và hiệu quả.
+    </p>
+    <img src="images/giao_vien.jpg" alt="Giáo viên trung tâm SOFIA">
+</section>
+
+<!-- CHƯƠNG TRÌNH -->
+<section id="chuongtrinh">
+    <h2>Chương trình đào tạo</h2>
+    <ul>
+        <li>Tiếng Anh thiếu nhi</li>
+        <li>Tiếng Anh giao tiếp</li>
+        <li>Cùng các môn học tự nhiên khác</li>
+        <li>Tiếng Anh cho học sinh – từ cấp 1 cho tới cấp 3</li>
+    </ul>
+</section>
+
+<!-- HOẠT ĐỘNG -->
+<section id="hoatdong">
+    <h2>Hoạt động & Tin tức</h2>
+    <p>
+        Trung tâm SOFIA thường xuyên tổ chức các hoạt động ngoại khóa,
+        câu lạc bộ tiếng Anh và các buổi giao lưu học thuật.
+    </p>
+    <img src="images/hoat_dong.jpg" alt="Hoạt động tại SOFIA">
+</section>
+
+<!-- LIÊN HỆ -->
+<section id="lienhe">
+    <h2>Liên hệ & Góp ý</h2>
+
+    <form onsubmit="guiGopY(); return false;">
+        <label>Họ và tên:</label>
+        <input type="text" required>
+
+        <label>Nội dung:</label>
+        <textarea rows="4" required></textarea>
+
+        <button type="submit">Gửi</button>
+    </form>
+
+    <p id="thongbao"></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-box">
+        <div>
+            <h3>SOFIA English Center</h3>
+            <p>Đồng hành cùng bạn trên con đường chinh phục tiếng Anh.</p>
+        </div>
+
+        <div>
+            <h3>Liên hệ</h3>
+            <p>Email: phuonghieuhuybao@gmail.com</p>
+            <p>sđt: 0866413318</p>
+        </div>
+
+        <div>
+            <h3>Địa chỉ</h3>
+            <p>Việt Nam</p>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © 2026 – Trung tâm Anh ngữ SOFIA | Bài tập HTML
+    </div>
+</footer>
+
+</body>
+</html>
